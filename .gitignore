@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.log
+venv/
+
+# Environment variables
+.env
+
+# Sample data
+sample_resume1.txt
+sample_resume2.txt
+sample_job_description.txt
